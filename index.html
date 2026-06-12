@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Agro Forte · Futuro Sustentável</title>
+<meta name="description" content="O agronegócio brasileiro rumo a um futuro forte, tecnológico e sustentável."/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- PROGRESSO -->
+<div id="progress-bar"></div>
+
+<!-- PARTÍCULAS -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- ======================================
+     HEADER
+======================================= -->
+<header>
+  <a href="#inicio" class="logo">
+    <div class="logo-emblem">🌾</div>
+    <div class="logo-words">
+      <h1>Agro Forte</h1>
+      <span>Futuro Sustentável</span>
+    </div>
+  </a>
+
+  <nav id="nav-menu">
+    <a href="#inicio" class="ativo">Início</a>
+    <a href="#pilares">Pilares</a>
+    <a href="#tecnologias">Tecnologias</a>
+    <a href="#numeros">Números</a>
+    <a href="#futuro">Futuro</a>
+    <a href="#newsletter" class="nav-cta">Inscrever-se →</a>
+  </nav>
+
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+</header>
+
+<!-- ======================================
+     HERO
+======================================= -->
+<section class="hero" id="inicio">
+  <div class="hero-grid container">
+
+    <div class="hero-texto">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        🇧🇷 Agronegócio Brasileiro em Movimento
+      </div>
+
+      <h1 class="hero-title">
+        O Campo que<br/>
+        Alimenta o<br/>
+        <span class="hl" id="typing-text">Futuro</span><span style="color:var(--verde-neon);animation:blink 1s infinite">|</span>
+      </h1>
+
+      <p class="hero-sub">
+        O Brasil lidera a revolução agrícola global com tecnologia de ponta,
+        práticas sustentáveis e inovação no campo. Descubra o agronegócio do século XXI —
+        forte, verde e conectado.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#pilares" class="btn-hero-primary">🌿 Explorar Pilares</a>
+        <a href="#tecnologias" class="btn-hero-sec">🤖 Ver Tecnologias</a>
+      </div>
+
+      <div class="hero-stats-row">
+        <div class="hero-stat">
+          <h3 data-target="350" data-suffix=" mi/t">0</h3>
+          <p>Produção de grãos</p>
+        </div>
+        <div class="hero-stat">
+          <h3 data-target="27" data-suffix="%" data-decimal="0">0</h3>
+          <p>Do PIB nacional</p>
+        </div>
+        <div class="hero-stat">
+          <h3 data-target="160" data-suffix=" países">0</h3>
+          <p>Destinos de exportação</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orb">
+        <div class="orb-ring"></div>
+        <div class="orb-ring"></div>
+        <div class="orb-ring"></div>
+        <div class="orb-inner">🌾</div>
+      </div>
+
+      <div class="float-tag">
+        <span class="ft-icon">📈</span>
+        <div>
+          <div class="ft-val">+20%</div>
+          <div class="ft-lbl">Produtividade</div>
+        </div>
+      </div>
+
+      <div class="float-tag">
+        <span class="ft-icon">💧</span>
+        <div>
+          <div class="ft-val">-50%</div>
+          <div class="ft-lbl">Uso de água</div>
+        </div>
+      </div>
+
+      <div class="float-tag">
+        <span class="ft-icon">🌿</span>
+        <div>
+          <div class="ft-val">Carbon</div>
+          <div class="ft-lbl">Neutro 2030</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======================================
+     PILARES
+======================================= -->
+<section class="secao" id="pilares">
+  <div class="container">
+    <div class="section-header revelar">
+      <span class="section-tag">🌱 Fundamentos</span>
+      <h2>Os Pilares do <span>Agro Forte</span></h2>
+      <div class="linha-deco"><span></span><span></span><span></span></div>
+      <p>Quatro fundamentos que sustentam o crescimento do agronegócio com responsabilidade e visão de futuro.</p>
+    </div>
+
+    <div class="pilares-lista">
+
+      <!-- Pilar 1 -->
+      <div class="pilar-card revelar-esq">
+        <div class="pilar-img">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80"
+               alt="Drone sobrevoando lavoura verde" loading="lazy"/>
+          <div class="img-overlay"></div>
+          <span class="img-chip">📡 Precisão</span>
+        </div>
+        <div class="pilar-body">
+          <div class="pilar-icon">🛰️</div>
+          <span class="pilar-tag">Agricultura de Precisão</span>
+          <h3>Tecnologia que transforma cada centímetro de solo</h3>
+          <p>
+            Drones com câmeras multiespectrais, satélites e sensores inteligentes mapeiam lavouras em tempo real,
+            identificando variações de umidade, pragas e deficiências nutricionais com precisão de centímetros.
+            Produtores que adotam estas tecnologias registram redução de até 30% no uso de agroquímicos e
+            aumento médio de 20% na produtividade por hectare.
+          </p>
+          <div class="pilar-chips">
+            <span class="chip">📉 -30% insumos</span>
+            <span class="chip">📈 +20% produção</span>
+            <span class="chip">🛰️ Satélite & Drone</span>
+            <span class="chip">🌍 Pegada mínima</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pilar 2 -->
+      <div class="pilar-card invertido revelar-dir">
+        <div class="pilar-img">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=80"
+               alt="Floresta tropical densa" loading="lazy"/>
+          <div class="img-overlay"></div>
+          <span class="img-chip">🌳 Floresta</span>
+        </div>
+        <div class="pilar-body">
+          <div class="pilar-icon">🌳</div>
+          <span class="pilar-tag">Preservação Ambiental</span>
+          <h3>Produzir mais, preservando o maior patrimônio do planeta</h3>
+          <p>
+            O Brasil detém 12% das florestas tropicais do mundo. O agronegócio moderno atua como guardião desse
+            legado. Práticas como o Sistema de Integração Lavoura-Pecuária-Floresta (iLPF) permitem produzir
+            alimentos, criar animais e restaurar biomas degradados na mesma área, sequestrando carbono enquanto
+            gera renda ao produtor.
+          </p>
+          <div class="pilar-chips">
+            <span class="chip">🌿 iLPF</span>
+            <span class="chip">💨 Sequestro CO₂</span>
+            <span class="chip">🏞️ Reserva legal</span>
+            <span class="chip">📋 CAR digital</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pilar 3 -->
+      <div class="pilar-card revelar-esq">
+        <div class="pilar-img">
+          <img src="https://images.unsplash.com/photo-1568526381923-caf3fd520382?w=600&q=80"
+               alt="Sistema de irrigação por aspersão" loading="lazy"/>
+          <div class="img-overlay"></div>
+          <span class="img-chip">💧 Gestão Hídrica</span>
+        </div>
+        <div class="pilar-body">
+          <div class="pilar-icon">💧</div>
+          <span class="pilar-tag">Segurança Hídrica</span>
+          <h3>Cada gota conta — a inteligência da água no campo</h3>
+          <p>
+            O Brasil é responsável por 12% de toda a água doce superficial do planeta. Sistemas de irrigação por
+            gotejamento e pivô central com automação reduzem o consumo hídrico em até 50%. Sensores IoT irrigam
+            apenas quando e onde é necessário, protegendo o solo da salinização — problema que ameaça regiões
+            produtoras em todo o mundo.
+          </p>
+          <div class="pilar-chips">
+            <span class="chip">💧 -50% água</span>
+            <span class="chip">📡 IoT no campo</span>
+            <span class="chip">🌾 Solo saudável</span>
+            <span class="chip">♻️ Reúso hídrico</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pilar 4 -->
+      <div class="pilar-card invertido revelar-dir">
+        <div class="pilar-img">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80"
+               alt="Painéis solares em propriedade rural" loading="lazy"/>
+          <div class="img-overlay"></div>
+          <span class="img-chip">☀️ Energia Limpa</span>
+        </div>
+        <div class="pilar-body">
+          <div class="pilar-icon">☀️</div>
+          <span class="pilar-tag">Energia Renovável</span>
+          <h3>O campo autossuficiente em energia verde</h3>
+          <p>
+            Fazendas brasileiras tornam-se miniusinas de energia limpa. Painéis fotovoltaicos, biodigestores
+            a partir de dejetos animais e mini-hidrelétricas em rios da propriedade são realidade crescente.
+            Com o agrosolar, produtores geram eletricidade própria, injetam excedente na rede e recebem
+            créditos — uma nova fonte de renda e menos emissões de gases de efeito estufa.
+          </p>
+          <div class="pilar-chips">
+            <span class="chip">☀️ Agrosolar</span>
+            <span class="chip">♻️ Biodigestor</span>
+            <span class="chip">📊 Crédito energia</span>
+            <span class="chip">🔋 Autossuficiência</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     TECNOLOGIAS
+======================================= -->
+<section class="secao tech-wrap" id="tecnologias">
+  <div class="container">
+    <div class="section-header revelar">
+      <span class="section-tag">🤖 Inovação</span>
+      <h2>Tecnologias que <span>Impulsionam</span> o Agro</h2>
+      <div class="linha-deco"><span></span><span></span><span></span></div>
+      <p>Ferramentas do futuro já presentes nas fazendas brasileiras — transformando o jeito de produzir.</p>
+    </div>
+
+    <div class="tech-grid">
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">01</span>
+        <span class="tech-emoji">🤖</span>
+        <h4>Robótica Agrícola</h4>
+        <p>Robôs autônomos realizam plantio, colheita e aplicação de defensivos com precisão milimétrica, operando 24h ininterruptas e reduzindo a dependência de mão de obra em atividades repetitivas de alto esforço.</p>
+      </div>
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">02</span>
+        <span class="tech-emoji">🧬</span>
+        <h4>Biotecnologia & Melhoramento</h4>
+        <p>Variedades geneticamente aprimoradas resistem a pragas, secas e doenças, produzindo mais com menos área. O Brasil lidera a pesquisa de cultivares tropicais para o Cerrado e Amazônia.</p>
+      </div>
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">03</span>
+        <span class="tech-emoji">🧠</span>
+        <h4>Inteligência Artificial</h4>
+        <p>Algoritmos de IA analisam terabytes de dados climáticos, históricos de produção e preços de mercado para recomendar o melhor momento de plantar, colher e comercializar, em tempo real.</p>
+      </div>
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">04</span>
+        <span class="tech-emoji">🌡️</span>
+        <h4>Sensoriamento Remoto</h4>
+        <p>Satélites e drones com câmeras multiespectrais identificam estresses hídricos, pragas e deficiências nutricionais antes de serem visíveis a olho nu, permitindo ação preventiva e rápida.</p>
+      </div>
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">05</span>
+        <span class="tech-emoji">🔗</span>
+        <h4>Blockchain & Rastreabilidade</h4>
+        <p>Da semente ao prato, o consumidor verifica a origem, práticas ambientais e certificados do produto em tempo real. Transparência que abre portas nos mercados mais exigentes do mundo.</p>
+      </div>
+
+      <div class="tech-item revelar">
+        <span class="tech-numero">06</span>
+        <span class="tech-emoji">🌦️</span>
+        <h4>Previsão Climática Avançada</h4>
+        <p>Modelos agroclimáticos hiperlocalidados oferecem previsões com até 15 dias de antecedência e resolução de 1km², permitindo planejamento de safra com segurança inédita no campo.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     NÚMEROS IMPACTANTES
+======================================= -->
+<section class="secao numeros-wrap" id="numeros">
+  <div class="container">
+    <div class="section-header revelar">
+      <span class="section-tag">📊 Dados</span>
+      <h2>O Agro em <span>Números</span></h2>
+      <div class="linha-deco"><span></span><span></span><span></span></div>
+      <p>Indicadores que mostram a força do agronegócio brasileiro no cenário global.</p>
+    </div>
+    <div class="numeros-grid revelar">
+      <div class="numero-item">
+        <div class="numero-val" data-target="350" data-suffix=" mi">0</div>
+        <div class="numero-label">Toneladas de grãos/ano</div>
+        <div class="numero-sub">Safra 2023/24</div>
+      </div>
+      <div class="numero-item">
+        <div class="numero-val" data-target="27" data-suffix="%">0</div>
+        <div class="numero-label">Do PIB nacional</div>
+        <div class="numero-sub">Participação direta</div>
+      </div>
+      <div class="numero-item">
+        <div class="numero-val" data-target="42" data-suffix=" mi">0</div>
+        <div class="numero-label">Empregos gerados</div>
+        <div class="numero-sub">Diretos e indiretos</div>
+      </div>
+      <div class="numero-item">
+        <div class="numero-val" data-target="160" data-suffix="">0</div>
+        <div class="numero-label">Países importadores</div>
+        <div class="numero-sub">Destinos de exportação</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     DEPOIMENTOS
+======================================= -->
+<section class="secao" id="depoimentos">
+  <div class="container">
+    <div class="section-header revelar">
+      <span class="section-tag">💬 Vozes do Campo</span>
+      <h2>Quem Já <span>Transforma</span> o Agro</h2>
+      <div class="linha-deco"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+
+  <div class="depoimentos-track">
+    <div class="depoimentos-inner">
+      <!-- Bloco 1 (dobrado para loop infinito) -->
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Depois que adotamos drones com mapeamento multiespectral, nossa produtividade cresceu 22% e gastamos menos em defensivos. O retorno veio em menos de 6 meses."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">MF</div>
+          <div><div class="depo-nome">Marcos Ferreira</div><div class="depo-cargo">Produtor de Soja — Mato Grosso</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Implementamos o iLPF na nossa fazenda há 4 anos. Hoje temos pecuária, soja e reflorestamento convivendo no mesmo espaço. Sequestro de carbono virou renda extra real."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">AC</div>
+          <div><div class="depo-nome">Ana Cardoso</div><div class="depo-cargo">Pecuarista — Goiás</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Instalamos painéis solares no pivô central. Hoje geramos 80% da nossa energia, e o excedente vai pra rede. A conta de energia virou receita."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">JP</div>
+          <div><div class="depo-nome">João Pimentel</div><div class="depo-cargo">Irrigante — Bahia</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Com rastreabilidade blockchain, abrimos mercado europeu que antes parecia impossível. Conseguimos certificação em 3 meses e nosso café já está em 9 países."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">LS</div>
+          <div><div class="depo-nome">Luísa Santos</div><div class="depo-cargo">Cafeicultora — Minas Gerais</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Sensores de solo e IA de irrigação reduziram nosso consumo hídrico em 47%. Passamos por duas secas sem perda significativa enquanto vizinhos sofreram muito."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">RM</div>
+          <div><div class="depo-nome">Roberto Meireles</div><div class="depo-cargo">Produtor de Frutas — Petrolina-PE</div></div>
+        </div>
+      </div>
+      <!-- Bloco 2 (espelho para loop suave) -->
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Depois que adotamos drones com mapeamento multiespectral, nossa produtividade cresceu 22% e gastamos menos em defensivos. O retorno veio em menos de 6 meses."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">MF</div>
+          <div><div class="depo-nome">Marcos Ferreira</div><div class="depo-cargo">Produtor de Soja — Mato Grosso</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Implementamos o iLPF na nossa fazenda há 4 anos. Hoje temos pecuária, soja e reflorestamento convivendo no mesmo espaço. Sequestro de carbono virou renda extra real."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">AC</div>
+          <div><div class="depo-nome">Ana Cardoso</div><div class="depo-cargo">Pecuarista — Goiás</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Instalamos painéis solares no pivô central. Hoje geramos 80% da nossa energia, e o excedente vai pra rede. A conta de energia virou receita."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">JP</div>
+          <div><div class="depo-nome">João Pimentel</div><div class="depo-cargo">Irrigante — Bahia</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Com rastreabilidade blockchain, abrimos mercado europeu que antes parecia impossível. Conseguimos certificação em 3 meses e nosso café já está em 9 países."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">LS</div>
+          <div><div class="depo-nome">Luísa Santos</div><div class="depo-cargo">Cafeicultora — Minas Gerais</div></div>
+        </div>
+      </div>
+      <div class="depo-card">
+        <div class="depo-stars">★★★★★</div>
+        <p class="depo-texto">"Sensores de solo e IA de irrigação reduziram nosso consumo hídrico em 47%. Passamos por duas secas sem perda significativa enquanto vizinhos sofreram muito."</p>
+        <div class="depo-autor">
+          <div class="depo-avatar">RM</div>
+          <div><div class="depo-nome">Roberto Meireles</div><div class="depo-cargo">Produtor de Frutas — Petrolina-PE</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     TIMELINE
+======================================= -->
+<section class="secao timeline-wrap" id="futuro">
+  <div class="container">
+    <div class="section-header revelar">
+      <span class="section-tag">🚀 Roadmap</span>
+      <h2>Roteiro para o <span>Futuro</span></h2>
+      <div class="linha-deco"><span></span><span></span><span></span></div>
+      <p>As grandes metas do agronegócio brasileiro rumo à liderança global sustentável.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-eixo"></div>
+
+      <div class="tl-item">
+        <div class="tl-ponto"></div>
+        <div class="tl-card">
+          <span class="tl-ano">2025</span>
+          <h4>Agro Digital Universal</h4>
+          <p>100% das propriedades com CAR digital ativo e acesso a plataformas de gestão agrícola via smartphone.</p>
+        </div>
+      </div>
+
+      <div class="tl-item dir">
+        <div class="tl-ponto"></div>
+        <div class="tl-card">
+          <span class="tl-ano">2027</span>
+          <h4>Rastreabilidade Total</h4>
+          <p>Toda a cadeia exportadora com rastreabilidade blockchain, atendendo às normas da UE e dos EUA.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ponto"></div>
+        <div class="tl-card">
+          <span class="tl-ano">2030</span>
+          <h4>Carbono Neutro no Campo</h4>
+          <p>Neutralidade de carbono no setor agropecuário com expansão do iLPF e mercado voluntário de carbono rural.</p>
+        </div>
+      </div>
+
+      <div class="tl-item dir">
+        <div class="tl-ponto"></div>
+        <div class="tl-card">
+          <span class="tl-ano">2035</span>
+          <h4>Liderança Global Sustentável</h4>
+          <p>Brasil consolida posição como maior exportador mundial de proteínas com o menor impacto ambiental por tonelada.</p>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-ponto"></div>
+        <div class="tl-card">
+          <span class="tl-ano">2050</span>
+          <h4>Alimentar 10 Bilhões</h4>
+          <p>Com a população global chegando a 10 bilhões, o agronegócio brasileiro será peça-chave na segurança alimentar mundial.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     NEWSLETTER
+======================================= -->
+<section class="secao newsletter-wrap" id="newsletter">
+  <div class="container">
+    <div class="newsletter-box revelar">
+      <span class="section-tag">📬 Newsletter</span>
+      <h2>Fique por Dentro do Agro</h2>
+      <p>
+        Receba análises, novidades tecnológicas e oportunidades do agronegócio brasileiro
+        diretamente no seu e-mail — sem spam, só conteúdo de valor.
+      </p>
+      <form class="nl-form" id="nl-form" novalidate>
+        <input type="email" placeholder="seuemail@exemplo.com.br" required/>
+        <button type="submit">Inscrever-se →</button>
+      </form>
+      <p class="nl-sucesso" id="nl-sucesso">✅ Inscrição confirmada! Bem-vindo ao futuro do agro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     FOOTER
+======================================= -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-emblem" style="width:36px;height:36px;font-size:1.1rem;">🌾</div>
+        <div class="logo-words">
+          <h1>Agro Forte</h1>
+          <span>Futuro Sustentável</span>
+        </div>
+      </div>
+      <p class="footer-desc">
+        Dedicado a promover o agronegócio brasileiro com inovação, sustentabilidade e
+        responsabilidade social. O campo é o futuro — e ele começa agora.
+      </p>
+      <div class="footer-selos">
+        <span class="selo">🌿 Sustentável</span>
+        <span class="selo">🇧🇷 Made in Brazil</span>
+        <span class="selo">♻️ Responsável</span>
+        <span class="selo">🤝 Parceiro do campo</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Conteúdo</h5>
+      <ul>
+        <li><a href="#pilares">Pilares</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#numeros">Números</a></li>
+        <li><a href="#futuro">Futuro</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Recursos</h5>
+      <ul>
+        <li><a href="#">Embrapa</a></li>
+        <li><a href="#">SENAR</a></li>
+        <li><a href="#">Mapa.gov.br</a></li>
+        <li><a href="#">CNA Brasil</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contato</h5>
+      <ul>
+        <li><a href="#">Sobre nós</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#">Parcerias</a></li>
+        <li><a href="#">Imprensa</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Agro Forte · Futuro Sustentável — Feito com <span class="footer-heart">❤️</span> no Brasil</p>
+    <p>Tecnologia a serviço do campo brasileiro</p>
+  </div>
+</footer>
+
+<!-- Botão topo -->
+<button id="btn-topo" aria-label="Voltar ao topo">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
